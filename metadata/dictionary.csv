@@ -1,0 +1,57 @@
+file,field,definition
+samples.csv,sample_id,"Release identifier assigned in workbook order. Each soil sample has its own ID, even when BioSample accessions recur."
+samples.csv,project,Archive accession or source key in Projects.
+samples.csv,id0,Original identifier of the study cell in Study cells. The sequence contains gaps.
+samples.csv,BioSample,Reported BioSample accession or accessions. A comma separates multiple identifiers.
+samples.csv,library_or_run,Contributing library identifiers or run accessions. Multiple entries are separated by commas.
+samples.csv,protocol_id,Key in Protocols. Each key represents one combination of recorded technical fields within a project.
+samples.csv,V4_length_bp,Length in base pairs of the standardized forward V4 segment used in the analysis.
+samples.csv,bacterial_reads,"Reads assigned to retained bacterial ASVs after quality control, chimera removal and SILVA 144 classification."
+samples.csv,richness_10000,"Expected number of amplicon sequence variants (ASVs) in 10,000 reads sampled without replacement. This is the map response."
+samples.csv,richness_full,Observed ASVs across all retained bacterial reads in this soil sample.
+samples.csv,profiles_10000,"Number of profiles rarefied separately. For SAMN27677739, two library estimates have equal weight. Full-depth metrics use combined counts."
+samples.csv,year,Reported sampling year or year component of the reported collection date.
+samples.csv,sampling_depth,"Reported depth or interval, including original units when specified. Unitless values retain the source format."
+samples.csv,archive_depth,Depth text from the archive where recorded separately. Values can differ from the published protocol.
+study_cells.csv,id0,Original study-cell identifier for joining to Samples. Distinct projects in one geographic cell have separate records.
+study_cells.csv,project,Source project from the one-to-one mapping between project and source_id in Projects.
+study_cells.csv,n_samples,Number of equally weighted soil samples in the project and 0.1° cell.
+study_cells.csv,richness_10000,Study-cell mean of sample richness_10000. This is the response used for fitting and evaluation.
+study_cells.csv,mean_reads,Mean number of retained bacterial reads per soil before rarefaction.
+study_cells.csv,spatial5,Held-out fold in fivefold spatial cross-validation.
+study_cells.csv,knndm5,Held-out fold in nearest-neighbour distance matching (kNNDM) with five folds.
+protocols.csv,protocol_id,Key for the technical fields in Samples. A combination can apply to many soils and does not define an independent study.
+protocols.csv,project,Archive accession or source key in Projects.
+protocols.csv,region,Original amplified region of the bacterial 16S rRNA gene.
+protocols.csv,primers,Primer designation or source description. PRJNA762046 records use the protocol from the Oregon subset.
+protocols.csv,primer_evidence,Scope of the available primer evidence. Study-level assignments can lack sample-specific confirmation.
+protocols.csv,V4_length_bp,Harmonized forward V4 length in base pairs after processing.
+protocols.csv,platform_family,Sequencer family recorded in the reviewed metadata.
+protocols.csv,instrument,Instrument assigned in the reviewed metadata.
+protocols.csv,archive_instrument,Instrument reported in the archive.
+protocols.csv,paper_instrument,Instrument reported in the associated paper.
+protocols.csv,platform_comparison,Comparison between reported instrument families in the paper and archive. Incomplete means at least one source is unavailable.
+protocols.csv,library_layout,Paired or single reads according to the archive.
+protocols.csv,nominal_length,Reported original read length and layout in base pairs. The deposited read lengths can differ.
+protocols.csv,read_modes_bp,Modal read lengths in the checked file prefixes. R1 and R2 denote read ends. Unassigned indicates no end label.
+protocols.csv,archive_modes_bp,"Read-length modes recorded separately for archived reads, in base pairs."
+protocols.csv,DNA_extraction,Reported DNA extraction kit or procedure. Some records describe a study-wide protocol.
+projects.csv,project,Unique archive project identifier or independent source key. Each record links to the public source.
+projects.csv,archive,"Repository or archive network, including the International Nucleotide Sequence Database Collaboration (INSDC)."
+projects.csv,samples,Number of training soil samples from this project.
+projects.csv,study_cells,Number of model records from this project after grouping soils within 0.1° cells.
+projects.csv,identifiers,Distinct contributing library or run identifiers from this project.
+projects.csv,article_status,Project review on 24 December 2026. Related papers describe a matching study but lack a verified link to these sequences.
+projects.csv,journal_doi,Principal project or consortium paper. References includes additional linked articles. One article can cover only a subset of a project.
+projects.csv,archive_url,Public repository record for this project.
+projects.csv,project_title,Archive title where available. PRJEB40350 uses a short study label in place of its long abstract.
+projects.csv,source_id,Source key used for the model. The project and source keys map one to one in this release.
+projects.csv,scope_note,Project attribution and its limits. Evidence for the 63 rechecked projects appears in review_63.csv.
+projects.csv,unverified_doi,Candidate DOI with an unresolved link to this project. Excluded from the verified citation list for this project.
+references.csv,project_ids,Archive identifiers linked to the paper. These include consortium papers. Publication of every sample in the paper is not implied.
+references.csv,doi,Journal article DOI. Each DOI appears once even when it links to more than one project.
+references.csv,citation,Bibliographic entry of the article associated with the source project or projects.
+other_sources.csv,project,"Source project for an additional data record, supplementary material, preprint or secondary use."
+other_sources.csv,role,"Sequence archives, supporting records and related studies. Related papers are excluded from the confirmed article count."
+other_sources.csv,source,"For sequence archives, the centre and first public date follow ENA. The record includes both project and study accessions."
+other_sources.csv,url,"Persistent link to the archive, data, report, related study or secondary analysis."

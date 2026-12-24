@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version used and acknowledge the underlying studies."
+title: "Global topsoil bacterial richness at 10,000 reads"
+authors:
+  - family-names: "Yu"
+    given-names: "Bingyue"
+version: "1.0.0"
+type: software
+repository-code: "https://github.com/unwinger/global-soil-bacterial-richness"

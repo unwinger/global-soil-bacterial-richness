@@ -1,0 +1,28 @@
+{
+  "scope": "Training rows and the archived 4096-position deployment benchmark only",
+  "training_study_cells": 3634,
+  "queries": 4096,
+  "training_csv_round_trip": true,
+  "overlap_rejected": true,
+  "versions": {
+    "python": "3.10.20",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "scipy": "1.15.3",
+    "sklearn": "1.7.2"
+  },
+  "results": {
+    "RF17": {
+      "max_absolute_training_difference_ASV": 0.0,
+      "equal_float32_query_values": 4096
+    },
+    "IDW": {
+      "max_absolute_training_difference_ASV": 0.0,
+      "equal_float32_query_values": 4096
+    },
+    "LocalOK": {
+      "max_absolute_training_difference_ASV": 0.0,
+      "equal_float32_query_values": 4096
+    }
+  }
+}

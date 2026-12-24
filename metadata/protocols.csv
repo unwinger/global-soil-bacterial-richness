@@ -1,0 +1,307 @@
+protocol_id,project,region,primers,primer_evidence,V4_length_bp,platform_family,instrument,archive_instrument,paper_instrument,platform_comparison,library_layout,nominal_length,read_modes_bp,archive_modes_bp,DNA_extraction
+P001,CRA007787,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,,MiSeq,incomplete comparison,Paired,2 × 300 bp,,,
+P002,ERP019482,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Single,,,,
+P003,ERP021541,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Single,,,,
+P004,ERP021542,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Single,,,,
+P005,ERP021544,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Single,,,,
+P006,MUSGONET_9913808,V4,515F/806R,Reported primer information,150,,,,,incomplete comparison,,,,,
+P007,PRJDB14264,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Single,,,,
+P008,PRJDB14893,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P009,PRJDB14893,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P010,PRJDB15754,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,R1=298,,
+P011,PRJDB15754,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=298, R2=301",,
+P012,PRJDB15754,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=299,300",,
+P013,PRJDB15754,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,R1=300,,
+P014,PRJDB15754,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=300, R2=301",,
+P015,PRJDB15754,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P016,PRJDB15754,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,R2=301,,
+P017,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=296, R2=300",,
+P018,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=296, R2=301",,
+P019,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=296,298, R2=300",,
+P020,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=296,301, R2=300",,
+P021,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=297, R2=300",,
+P022,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=298, R2=300",,
+P023,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=298, R2=300,301",,
+P024,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=298,301, R2=300,301",,
+P025,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=299,301, R2=300",,
+P026,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=300, R2=300",,
+P027,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300",,
+P028,PRJDB17712,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P029,PRJDB19896,V4,,No pair assigned,150,NextSeq,NextSeq,NextSeq,,incomplete comparison,Paired,,"R1=292, R2=292",,
+P030,PRJEB104978,V4,515F/806RMODIFIEDWALTERS,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P031,PRJEB19500,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Single,,Unassigned=151,,
+P032,PRJEB19856,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,300 bp forward + 200 bp reverse,"R1=200, R2=289",,
+P033,PRJEB19856,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,300 bp forward + 200 bp reverse,"R1=288, R2=200",,
+P034,PRJEB19856,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,300 bp forward + 200 bp reverse,R1=289,,
+P035,PRJEB19856,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,300 bp forward + 200 bp reverse,"R1=289, R2=200",,
+P036,PRJEB19856,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,300 bp forward + 200 bp reverse,"R1=289, R2=201",,
+P037,PRJEB19856,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,300 bp forward + 200 bp reverse,"R1=290, R2=200",,
+P038,PRJEB19856,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,300 bp forward + 200 bp reverse,"R1=290, R2=201",,
+P039,PRJEB19856,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,300 bp forward + 200 bp reverse,"R1=290, R2=301",,
+P040,PRJEB19856,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,300 bp forward + 200 bp reverse,R1=291,,
+P041,PRJEB19856,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,300 bp forward + 200 bp reverse,"R1=291, R2=201",,
+P042,PRJEB19856,V4,515F/806RB,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,300 bp forward + 200 bp reverse,"R1=291, R2=301",,
+P043,PRJEB29109,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq,same reported family,Paired,,"R1=251, R2=250",,Qiagen PowerSoil; duplicate DNA extractions
+P044,PRJEB29109,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq,same reported family,Paired,,"R1=251, R2=250, R2=251",,Qiagen PowerSoil; duplicate DNA extractions
+P045,PRJEB29109,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq,same reported family,Paired,,"R1=251, R2=250,251, R2=250",,Qiagen PowerSoil; duplicate DNA extractions
+P046,PRJEB29109,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq,same reported family,Paired,,"R1=251, R2=251",,Qiagen PowerSoil; duplicate DNA extractions
+P047,PRJEB29109,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq,same reported family,Paired,,"R1=251, R2=251, R2=250",,Qiagen PowerSoil; duplicate DNA extractions
+P048,PRJEB31356,V4,515F-Y/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,PE300 reported; deposited biological reads vary in length,"R1=251, R2=251",,515F-Y/806R; MO BIO PowerSoil; Illumina MiSeq
+P049,PRJEB31356,V4,515F-Y/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,PE300 reported; deposited biological reads vary in length,"R1=292, R2=292, R1=251, R2=251",,515F-Y/806R; MO BIO PowerSoil; Illumina MiSeq
+P050,PRJEB31356,V4,515F-Y/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,PE300 reported; deposited biological reads vary in length,"R1=292, R2=301, R1=251, R2=251",,515F-Y/806R; MO BIO PowerSoil; Illumina MiSeq
+P051,PRJEB31699,V3-V4,341F/805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=276, R2=280",,
+P052,PRJEB31962,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,,"R1=250, R2=250",,MiSeq; DNeasy PowerSoil; 8 inter-row cores per sample
+P053,PRJEB38745,V4,,No pair assigned,150,HiSeq,Illumina HiSeq 2000,Illumina HiSeq 2000,,incomplete comparison,Paired,,"R1=275, R2=276",,
+P054,PRJEB38745,V4,,No pair assigned,150,HiSeq,Illumina HiSeq 2000,Illumina HiSeq 2000,,incomplete comparison,Paired,,"R1=276, R2=275",,
+P055,PRJEB38745,V4,,No pair assigned,150,HiSeq,Illumina HiSeq 2000,Illumina HiSeq 2000,,incomplete comparison,Paired,,"R1=276, R2=276",,
+P056,PRJEB40350,V4,BeCrop custom V4,Custom primer set,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 301 bp,"R1=300, R2=300",,
+P057,PRJEB40350,V4,BeCrop custom V4,Custom primer set,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 301 bp,R1=301,,
+P058,PRJEB40350,V4,BeCrop custom V4,Custom primer set,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 301 bp,"R1=301, R2=301",,
+P059,PRJEB44367,V4,U518F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=273, R2=269",,
+P060,PRJEB59715,V3-V4,341F/805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P061,PRJEB60029,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 300 bp,"R1=253, R2=253",,
+P062,PRJEB70653,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=273, R2=279",,
+P063,PRJEB70653,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=273, R2=281",,
+P064,PRJEB70653,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=281, R2=273",,
+P065,PRJEB70653,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=281, R2=282",,
+P066,PRJEB70653,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=282, R2=279",,
+P067,PRJEB70653,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=282, R2=281",,
+P068,PRJEB83087,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P069,PRJEB83087,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=250, R2=250",,
+P070,PRJEB83087,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,R1=251,,
+P071,PRJEB83087,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,
+P072,PRJEB84039,V4,515F-Y/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,PE300 in published study,"R1=292, R2=301",,515F-Y/806R; MO BIO PowerSoil; Illumina MiSeq
+P073,PRJEB89556,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Single,,Unassigned=301,,
+P074,PRJEB97070,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P075,PRJEB97070,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,R1=251,,
+P076,PRJNA1001621,V3-V4,338F/806R,Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,,,
+P077,PRJNA1001621,V3-V4,338F/806R,Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,"R1=245, R2=245",,
+P078,PRJNA1001621,V3-V4,338F/806R,Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,"R1=245,246, R2=245,246",,
+P079,PRJNA1001621,V3-V4,338F/806R,Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,"R1=246, R2=246",,
+P080,PRJNA1001621,V3-V4,338F/806R,Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,"R1=246,247, R2=246,247",,
+P081,PRJNA1001621,V3-V4,338F/806R,Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,"R1=247, R2=247",,
+P082,PRJNA1001621,V3-V4,338F/806R,Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,"R1=250, R2=250",,
+P083,PRJNA1004844,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=250, R2=250",,
+P084,PRJNA1012880,V4,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=225, R2=224",,
+P085,PRJNA1021963,V4-V5,515FB/926R,Reported primer information,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=238, R2=238",,"Qiagen DNeasy PowerSoil Pro; 250 mg air-dried, pulverised soil"
+P086,PRJNA1023863,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P087,PRJNA1032247,V4,515F/806R,Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Single,,Unassigned=200,,
+P088,PRJNA1037019,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P089,PRJNA1048298,V3-V4,338F/806R (read endpoints); 515F/806R (follow-up),Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,,incomplete comparison,Paired,2 × 250 bp (original study),"R1=246, R2=246",,
+P090,PRJNA1048298,V3-V4,338F/806R (read endpoints); 515F/806R (follow-up),Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,,incomplete comparison,Paired,2 × 250 bp (original study),"R1=247, R2=247",,
+P091,PRJNA1058171,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,,"R1=301, R2=301",,
+P092,PRJNA1058171,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,,"Unassigned=301, R1=301, R2=301",,
+P093,PRJNA1058532,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=250, R2=251",,DNeasy/PowerSoil DNA Isolation Kit
+P094,PRJNA1058655,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,,"R1=301, R2=301",,
+P095,PRJNA1058655,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,,"Unassigned=301, R1=301, R2=301",,
+P096,PRJNA1065643,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P097,PRJNA1065643,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P098,PRJNA1066703,,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P099,PRJNA1066703,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=250, R2=250",,DNeasy PowerSoil Pro
+P100,PRJNA1067640,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 150 bp,Unassigned=300,archived single=300,
+P101,PRJNA1075787,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P102,PRJNA1083743,V4-V5,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300",,
+P103,PRJNA1084892,V4-V5,515F/907R,Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,"R1=210, R2=210",,FastDNA Spin Kit (MP Biomedicals)
+P104,PRJNA1116093,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P105,PRJNA1135141,V3-V4,341F/806R,Reported primer information,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,DNeasy PowerSoil Pro (Qiagen)
+P106,PRJNA1135141,V3-V4,V3F/806R (nomenclature in paper),Reported primer information,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,DNeasy PowerSoil Pro (Qiagen)
+P107,PRJNA1137081,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=292, R2=292",,
+P108,PRJNA1137255,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300",,DNeasy PowerSoil Pro
+P109,PRJNA1154301,V4,,No pair assigned,150,MiSeq,MiSeq,Illumina MiSeq,MiSeq,same reported family,Paired,,"R1=251, R2=251",,
+P110,PRJNA1156798,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,,"R1=301, R2=300",1=301; 2=300,
+P111,PRJNA1165534,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P112,PRJNA1166749,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,DNeasy PowerSoil
+P113,PRJNA1170895,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=250, R2=250",,
+P114,PRJNA1178745,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,
+P115,PRJNA1187332,V3-V4,341F/806R,Reported primer information,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=300, R2=300",,Qiagen DNeasy PowerSoil Pro
+P116,PRJNA1191494,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,
+P117,PRJNA1191896,,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=236, R2=236",,
+P118,PRJNA1191896,,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=237, R2=237",,
+P119,PRJNA1191896,,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=238, R2=238",,
+P120,PRJNA1203594,V4,515F/806R,Reported primer information,150,HiSeq,HiSeq,HiSeq,MiSeq,reported families differ,Paired,2x300 bp in paper; observed FASTQ includes shorter reads,"R1=292, R2=299",,MoBio PowerSoil; homogenized whole field soil cores from transects through two cultivated cranberry fields
+P121,PRJNA1203594,V4,515F/806R,Reported primer information,150,HiSeq,HiSeq,HiSeq,MiSeq,reported families differ,Paired,2x300 bp in paper; observed FASTQ includes shorter reads,"R1=292, R2=299,300",,MoBio PowerSoil; homogenized whole field soil cores from transects through two cultivated cranberry fields
+P122,PRJNA1203594,V4,515F/806R,Reported primer information,150,HiSeq,HiSeq,HiSeq,MiSeq,reported families differ,Paired,2x300 bp in paper; observed FASTQ includes shorter reads,"R1=292, R2=300",,MoBio PowerSoil; homogenized whole field soil cores from transects through two cultivated cranberry fields
+P123,PRJNA1216281,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Single,,,,
+P124,PRJNA1216281,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Single,,Unassigned=292,,
+P125,PRJNA1216281,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Single,,Unassigned=301,,
+P126,PRJNA1223696,V4-V5,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P127,PRJNA1242586,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P128,PRJNA1242850,V4-V5,,No pair assigned,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,,"R1=301, R2=301",1=301; 2=301,
+P129,PRJNA1254894,V3-V4,,No pair assigned,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,"R1=228, R2=224",,
+P130,PRJNA1254894,V3-V4,,No pair assigned,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,"R1=229, R2=223",,
+P131,PRJNA1254894,V3-V4,,No pair assigned,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,"R1=231, R2=219",,
+P132,PRJNA1254894,V3-V4,,No pair assigned,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,"R1=231, R2=227",,
+P133,PRJNA1254894,V3-V4,341F/805R,Reported primer information,150,NovaSeq,NovaSeq,NovaSeq,NovaSeq,same reported family,Paired,,,,
+P134,PRJNA1266097,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,,"R1=251, R2=251",,
+P135,PRJNA1267153,V4,,No pair assigned,150,HiSeq,HiSeq,HiSeq,,incomplete comparison,Paired,,,,
+P136,PRJNA1267153,V4,,No pair assigned,150,HiSeq,HiSeq,HiSeq,,incomplete comparison,Paired,,R1=292,,
+P137,PRJNA1281203,V3-V4,341F/805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,,,,
+P138,PRJNA1281203,V3-V4,341F/805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,,"R1=301, R2=301",,
+P139,PRJNA1289908,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=292, R2=292",,
+P140,PRJNA1289908,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=292, R2=300",,
+P141,PRJNA1313334,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 300 bp,"R1=301, R2=301",,
+P142,PRJNA1336446,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=238, R2=237",,
+P143,PRJNA1336446,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=239, R2=237",,
+P144,PRJNA1336446,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=240, R2=240",,
+P145,PRJNA1345893,V3-V4,,No pair assigned,150,NovaSeq,NovaSeq,NovaSeq,,incomplete comparison,Paired,,,,
+P146,PRJNA1348953,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=300, R2=300",,
+P147,PRJNA1353138,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300,301",,
+P148,PRJNA1363873,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,R1=254,,
+P149,PRJNA1364335,V4,BeCrop custom V4,Custom primer set,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 301 bp,,,Qiagen DNeasy PowerLyzer PowerSoil; bead beating
+P150,PRJNA1364335,V4,BeCrop custom V4,Custom primer set,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 301 bp,,R1=301; R2=301,Qiagen DNeasy PowerLyzer PowerSoil; bead beating
+P151,PRJNA1394536,V3-V4,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=250, R2=250",,
+P152,PRJNA1398590,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=151, R2=150",,
+P153,PRJNA1398590,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=151, R2=151",,
+P154,PRJNA1400468,V3-V4,,No pair assigned,150,NextSeq,NextSeq,NextSeq,NextSeq,same reported family,Paired,,,,
+P155,PRJNA1400468,V3-V4,,No pair assigned,150,NextSeq,NextSeq,NextSeq,NextSeq,same reported family,Paired,,"R1=301, R2=301",,
+P156,PRJNA1415146,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P157,PRJNA1415146,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,R1=301,,
+P158,PRJNA1415146,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P159,PRJNA1439175,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=236, R2=236",,
+P160,PRJNA1439175,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=237, R2=237",,
+P161,PRJNA1439175,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=238, R2=238",,
+P162,PRJNA1469809,V3-V4,341F/805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P163,PRJNA1473722,V3-V4,338F/806R,Reported primer information,150,NextSeq,NextSeq,NextSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P164,PRJNA1477628,V4,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=256, R2=256",,
+P165,PRJNA1502532,V3-V4,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=236, R2=236",,
+P166,PRJNA1502532,V3-V4,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=237, R2=237",,
+P167,PRJNA1502532,V3-V4,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=238, R2=238",,
+P168,PRJNA1518329,V3-V4,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=241, R2=251",,
+P169,PRJNA1518329,V3-V4,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=242, R2=251",,
+P170,PRJNA1518329,V3-V4,,No pair assigned,150,NovaSeq,Illumina NovaSeq 6000,Illumina NovaSeq 6000,,incomplete comparison,Paired,,"R1=243, R2=251",,
+P171,PRJNA1526451,V4-V5,,No pair assigned,150,HiSeq,Illumina HiSeq 2500,Illumina HiSeq 2500,,incomplete comparison,Paired,,"R1=251, R2=251",,DNeasy PowerSoil
+P172,PRJNA1565361,V4,,No pair assigned,150,NovaSeq,NovaSeq,NovaSeq,,incomplete comparison,Paired,,,,
+P173,PRJNA301533,V3-V4,341F/805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P174,PRJNA301533,V3-V4,341F/805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=312, R2=311",,
+P175,PRJNA301533,V3-V4,341F/805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=312, R2=311,312",,
+P176,PRJNA301533,V3-V4,341F/805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=312, R2=312",,
+P177,PRJNA301533,V3-V4,341F/805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,R2=312,,
+P178,PRJNA308872,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Single,,,,
+P179,PRJNA311763,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,MoBio PowerSoil DNA Isolation Kit
+P180,PRJNA312997,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=181, R2=180",,
+P181,PRJNA338717,V3-V4,341F/785R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P182,PRJNA362455,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,MiSeq 2x250 (paper); paired FASTQ verified,"R1=250, R2=210",,"Root-free orchard bulk soil pooled near four trees in each grove; MoBio PowerSoil, modified authors protocol"
+P183,PRJNA362455,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,MiSeq 2x250 (paper); paired FASTQ verified,"R1=250, R2=250",,"Root-free orchard bulk soil pooled near four trees in each grove; MoBio PowerSoil, modified authors protocol"
+P184,PRJNA413933,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,
+P185,PRJNA417545,V3-V4,341F/785R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Single,,,,
+P186,PRJNA418381,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=243, R2=251",,
+P187,PRJNA422406,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=251, R2=250",,
+P188,PRJNA422759,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 300 bp,"R1=300, R2=300",,
+P189,PRJNA450848,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P190,PRJNA464362,V3-V4,341F/805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P191,PRJNA483767,,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=224, R2=224",,
+P192,PRJNA483767,,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=224, R2=251",,
+P193,PRJNA492265,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,
+P194,PRJNA495023,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300",,
+P195,PRJNA517390,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=300, R2=300",,
+P196,PRJNA548155,V4,515F/806R,Reported primer information,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,MO BIO PowerMag with Mini-Beadbeater bead beating
+P197,PRJNA553985,V4,515F/806R,Reported primer information,150,HiSeq,HiSeq,HiSeq,MiSeq,reported families differ,Paired,2 × 300 bp,"R1=200, R2=200",,
+P198,PRJNA553985,V4,515F/806R,Reported primer information,150,HiSeq,HiSeq,HiSeq,MiSeq,reported families differ,Paired,2 × 300 bp,"Unassigned=200, R1=200, R2=200",,
+P199,PRJNA556441,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=292, R2=300",,
+P200,PRJNA562601,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2x250 bp; explicit in source,"R1=251, R2=251",,
+P201,PRJNA562601,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2x250 bp; explicit in source,"Unassigned=251, R1=251, R2=251",,
+P202,PRJNA564811,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,Qiagen/MoBio PowerLyzer PowerSoil
+P203,PRJNA564811,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,
+P204,PRJNA575950,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P205,PRJNA587134,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,Qiagen DNeasy PowerSoil + bead beating
+P206,PRJNA587150,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P207,PRJNA592367,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 250 bp,"R1=243, R2=251",1=243; 2=251,
+P208,PRJNA592367,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 250 bp,"R1=292, R2=300",1=292; 2=300,
+P209,PRJNA596166,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=274, R2=279",,
+P210,PRJNA596166,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"Unassigned=284, R1=274, R2=279",,
+P211,PRJNA601984,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=300, R2=300",,
+P212,PRJNA612815,V4-V5,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300",,
+P213,PRJNA612815,V4-V5,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P214,PRJNA613915,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P215,PRJNA630593,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,Qiagen DNeasy PowerMax Soil Kit
+P216,PRJNA631872,,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,
+P217,PRJNA631872,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,
+P218,PRJNA640474,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,Illumina MiSeq,same reported family,Paired,2 × 300 bp,"R1=301, R2=300",,PowerSoil-htp / DNeasy PowerSoil-htp
+P219,PRJNA640474,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,Illumina MiSeq,same reported family,Paired,2 × 300 bp,"R1=320, R2=279",,PowerSoil-htp / DNeasy PowerSoil-htp
+P220,PRJNA642232,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=291, R2=291",,
+P221,PRJNA642232,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=291, R2=291,301",,
+P222,PRJNA642232,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=291, R2=301",,
+P223,PRJNA643350,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=250, R2=250",,
+P224,PRJNA643923,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300",,
+P225,PRJNA643923,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P226,PRJNA646524,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq v3,same reported family,Paired,2 × 300 bp,"R1=301, R2=301",,Qiagen DNeasy PowerSoil
+P227,PRJNA647314,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=250, R2=250",,
+P228,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=206",,
+P229,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=206,224,229,254",,
+P230,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=208",,
+P231,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=208,227",,
+P232,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=209,260",,
+P233,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=224",,
+P234,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=224,258",,
+P235,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=225,245,246",,
+P236,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=225,256",,
+P237,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=227",,
+P238,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=227,267",,
+P239,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=256",,
+P240,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=256,260",,
+P241,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=258",,
+P242,PRJNA649230,V3-V4,PRO341F/PRO805R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=259",,
+P243,PRJNA658136,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,FastDNA
+P244,PRJNA659159,V4-V5,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=239, R2=239",,
+P245,PRJNA659159,V4-V5,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=289, R2=289",,
+P246,PRJNA659159,V4-V5,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=290, R2=289",,
+P247,PRJNA659159,V4-V5,515F/926R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=239, R2=239",,
+P248,PRJNA659159,V4-V5,515F/926R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=289, R2=289",,
+P249,PRJNA659159,V4-V5,515F/926R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=290, R2=289",,
+P250,PRJNA659159,V4-V5,515F/926R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=291, R2=289",,
+P251,PRJNA659980,V4,515FMOD/806RMOD,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Single,2 × 300 bp,Unassigned=253,archived single=253,
+P252,PRJNA662920,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Single,,Unassigned=151,,
+P253,PRJNA663701,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=243, R2=243",,Qiagen DNeasy PowerSoil Kit
+P254,PRJNA663701,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=243, R2=243,251",,Qiagen DNeasy PowerSoil Kit
+P255,PRJNA663701,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=243, R2=251",,Qiagen DNeasy PowerSoil Kit
+P256,PRJNA663701,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=243,251, R2=243",,Qiagen DNeasy PowerSoil Kit
+P257,PRJNA663701,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=243",,Qiagen DNeasy PowerSoil Kit
+P258,PRJNA687358,V3-V4,S-D-BACT-0341-B-S-17/S-D-BACT-0785-A-A-21,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P259,PRJNA687358,V3-V4,S-D-BACT-0341-B-S-17/S-D-BACT-0785-A-A-21,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300",,
+P260,PRJNA718346,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,R1=151,,
+P261,PRJNA718346,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=151, R2=151",,
+P262,PRJNA735914,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300",,DNeasy PowerSoil + PowerLyzer
+P263,PRJNA735914,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300, R2=300,301",,DNeasy PowerSoil + PowerLyzer
+P264,PRJNA735914,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300, R2=301",,DNeasy PowerSoil + PowerLyzer
+P265,PRJNA735914,V3-V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301, R2=300",,DNeasy PowerSoil + PowerLyzer
+P266,PRJNA753265,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=300, R2=301",,DNeasy PowerSoil
+P267,PRJNA753265,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,DNeasy PowerSoil
+P268,PRJNA761539,V4,515F/806R,Reported primer information,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300",,DNeasy PowerSoil / PowerSoil Pro (soils from the same survey)
+P269,PRJNA761539,V4,515F/806R,Reported primer information,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,DNeasy PowerSoil / PowerSoil Pro (soils from the same survey)
+P270,PRJNA762046,V4,515F/806R in the published Oregon subset,Project protocol only. The sample-specific pair is unresolved.,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P271,PRJNA762046,V4,515F/806R in the published Oregon subset,Project protocol only. The sample-specific pair is unresolved.,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,R1=301,,
+P272,PRJNA762046,V4,515F/806R in the published Oregon subset,Project protocol only. The sample-specific pair is unresolved.,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P273,PRJNA780894,V3-V4,341F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P274,PRJNA786545,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,Original MiSeq 2x250; archive read lengths variable,"R1=251, R2=251",,
+P275,PRJNA786545,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,Original MiSeq 2x250; archive read lengths variable,"R1=8, R2=8",,
+P276,PRJNA786545,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,Original MiSeq 2x250; archive read lengths variable,"R1=8,251, R2=8,251",,
+P277,PRJNA798077,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=151, R2=151",,Qiagen DNeasy PowerSoil
+P278,PRJNA807934,V4-V5,515F/909R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq,same reported family,Paired,,,,"Qiagen DNeasy PowerSoil, modified elution"
+P279,PRJNA807934,V4-V5,515F/909R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq,same reported family,Paired,,Unassigned=304,,"Qiagen DNeasy PowerSoil, modified elution"
+P280,PRJNA807934,V4-V5,515F/909R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq,same reported family,Paired,,Unassigned=425,,"Qiagen DNeasy PowerSoil, modified elution"
+P281,PRJNA807934,V4-V5,515F/909R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq,same reported family,Paired,,Unassigned=427,,"Qiagen DNeasy PowerSoil, modified elution"
+P282,PRJNA817003,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,DNeasy PowerSoil
+P283,PRJNA825513,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,Qiagen/MoBio PowerLyzer PowerSoil
+P284,PRJNA828614,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=300",,
+P285,PRJNA837115,V4-V5,515F/928R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Single,2 × 250 bp,,,
+P286,PRJNA841233,V3-V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,
+P287,PRJNA851255,V4-V5,515F/909R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Single,,Unassigned=425,,
+P288,PRJNA851255,V4-V5,515F/909R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Single,,"Unassigned=425,427",,
+P289,PRJNA851255,V4-V5,515F/909R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Single,,Unassigned=427,,
+P290,PRJNA857550,V4,V4 two-step PCR; see primary Methods,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 300 bp,"R1=301, R2=301",,
+P291,PRJNA857804,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,
+P292,PRJNA861095,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,Qiagen DNeasy PowerSoil
+P293,PRJNA861315,V4,,No pair assigned,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,Qiagen DNeasy PowerSoil
+P294,PRJNA867662,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 300 bp,,,
+P295,PRJNA884366,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=251, R2=251",,
+P296,PRJNA898410,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P297,PRJNA952168,V4-V5,515F/926R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq,same reported family,Paired,2 × 300 bp,,,"Qiagen DNeasy PowerSoil HTP 96, Q12955-4; three 0.2 g extractions combined"
+P298,PRJNA952168,V4-V5,515F/926R,Reported primer information,150,MiSeq,MiSeq,MiSeq,Illumina MiSeq,same reported family,Paired,2 × 300 bp,"R1=238, R2=250",,"Qiagen DNeasy PowerSoil HTP 96, Q12955-4; three 0.2 g extractions combined"
+P299,PRJNA966933,V4,,No pair assigned,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,,"R1=301, R2=301",,
+P300,PRJNA966933,V4,515F/806R,Reported primer information,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=300, R2=301",,DNeasy PowerSoil
+P301,PRJNA966933,V4,515F/806R,Reported primer information,150,MiSeq,Illumina MiSeq,Illumina MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,DNeasy PowerSoil
+P302,PRJNA992073,V3-V4,341F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,Qiagen DNeasy PowerSoil Pro; 250 mg sieved soil
+P303,PRJNA992073,V3-V4,341F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,"R1=301, R2=301",,Qiagen DNeasy PowerSoil Pro; 250 mg sieved soil
+P304,PRJNA999916,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,,incomplete comparison,Paired,,,,
+P305,SRP117325,V4,515F/806R,Reported primer information,150,MiSeq,MiSeq,MiSeq,MiSeq,same reported family,Paired,2 × 250 bp,"R1=151, R2=151",1=151; 2=151,
+P306,mgp94905,V4,,No pair assigned,150,,,,,incomplete comparison,,,,,
