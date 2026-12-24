@@ -131,7 +131,9 @@ def write_tiles(files, folder, source, area):
     digests = []
     with ExitStack() as stack:
         ref = stack.enter_context(rasterio.open(source))
-        check_grid(ref, 1, 3, FILL)
+        if ref.count not in (1, 3):
+            raise ValueError("Use the single-band fine map or original three-band product")
+        check_grid(ref, 1, ref.count, FILL)
         outputs = {k: stack.enter_context(open_output(folder, k)) for k in SCALES}
         for i, path in enumerate(files):
             a = read_tile(path, i, ref)
