@@ -6,6 +6,20 @@ The maps estimate how many distinct bacterial 16S V4 amplicon sequence variants 
 
 ![Global predictions of expected bacterial ASV richness at 0.01 degrees](docs/richness.png)
 
+## Download numerical maps
+
+| Product | 0.01° | 0.1° | 0.5° |
+|:---|---:|---:|---:|
+| Ensemble | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/Ensemble_richness_0p01.tif) | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/Ensemble_richness_0p1.tif) | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/Ensemble_richness_0p5.tif) |
+| Random forest | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/RF17_richness_0p01.tif) | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/RF17_richness_0p1.tif) | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/RF17_richness_0p5.tif) |
+| Inverse distance weighting | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/IDW_richness_0p01.tif) | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/IDW_richness_0p1.tif) | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/IDW_richness_0p5.tif) |
+| Local ordinary kriging | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/LocalOK_richness_0p01.tif) | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/LocalOK_richness_0p1.tif) | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/LocalOK_richness_0p5.tif) |
+| Ensemble applicability | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/Ensemble_AOA_0p01.tif) | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/Ensemble_AOA_0p1.tif) | [TIFF](https://github.com/unwinger/global-soil-bacterial-richness/releases/download/v1.0.0/Ensemble_AOA_0p5.tif) |
+
+[Release files](https://github.com/unwinger/global-soil-bacterial-richness/releases/tag/v1.0.0) · [SHA-256 checksums](SHA256SUMS.txt) · [Grid and band guide](maps/) · [Archive restoration](scripts/restore.py)
+
+All maps use WGS 84 (EPSG:4326). Read richness from band 1 and mask −9999. The two coarser grids are valid-area-weighted means derived directly from the 0.01° predictions. Use the numerical TIFFs for analysis. The previews use the Equal Earth projection and Natural Earth coastlines.
+
 ## How well do the maps predict held-out observations?
 
 | Model | Spatial 5-fold R² | kNNDM 5-fold R² | Random 10-fold R² | Mean R² across 100 random holdouts |
@@ -26,10 +40,18 @@ See [all R² values](validation/R2.csv) for the components, kNNDM ten-fold basel
 
 The [ensemble input domain](applicability/) covers 93.01% of supported area under spatial five-fold calibration and 91.90% under kNNDM. The map uses the 75 nonconstant columns among the 83 distinct environmental inputs. Both layers share the prediction mask.
 
+![Environmental similarity under spatial and kNNDM calibration](docs/applicability.png)
+
+Both calibrations cover 91.90% of mapped area. Spatial calibration alone adds 1.12 percentage points. Neither covers 6.99%. Grey land lacks predictions. The percentages use unrounded ellipsoidal areas and may differ from 100% in total after rounding.
+
 ## How the maps were built
 
 We combined geographically weighted random forest (33.97%), TabPFN (46.15%) and a spatial generalized additive model (19.88%). We estimated the weights from out-of-fold predictions. The deployed GAM retains precipitation and omits the precipitation-to-potential-evapotranspiration ratio. Training pooled sequencing protocols. The 0.01° spacing describes the prediction grid. Environmental measurements and site observations have different spatial supports.
 
-The [model code](model/) and [baseline code](baselines/) take prepared training and query tables. The release includes the data needed to check the response aggregation, model weights and scores. Refitting also requires separately sourced covariates, locations and the TabPFN checkpoint.
+The [model code](model/) and [baseline code](baselines/) take prepared training and query tables. Run `python scripts/check_samples.py`, `python model/test_ensemble.py` and `python validation/recompute.py` to check response aggregation, model weights and scores. Refitting also requires separately sourced covariates, locations and the TabPFN checkpoint.
+
+## Cite this release
+
+Yu, Bingyue. *Global topsoil bacterial richness at 10,000 reads*, version 1.0.0. [Citation metadata](CITATION.cff). Please also credit the [source studies](metadata/project_citations.csv).
 
 See [rights and attribution](NOTICE.md) before reuse. This repository does not grant a general open licence.
