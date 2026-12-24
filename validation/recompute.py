@@ -32,7 +32,7 @@ def main():
         check(row, metrics([row]))
         grouped[row["cv"], row["model"]].append(row)
     summaries = read("scores.csv")
-    if len(grouped) != len(summaries) or len(grouped) != 42:
+    if len(grouped) != len(summaries) or len(grouped) != 40:
         raise ValueError("Unexpected number of comparisons")
     scores = {}
     counts = dict(spatial5=5, knndm5=5, knndm10=10, random10=10, holdout=100,

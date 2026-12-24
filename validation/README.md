@@ -13,7 +13,7 @@ We averaged expected richness at 10,000 bacterial reads within each study and 0.
 
 ## Models and pairing
 
-The ensemble combines geographically weighted random forest (GRF), TabPFN and the revised spatial GAM with 18 predictor groups, excluding precipitation divided by potential evapotranspiration. The two-model comparison uses GRF and TabPFN. Each outer split estimates mixture weights on its training rows using inner spatial and distance-matched folds. Row 1 under fit gives the deployment weights. The outer five-fold test sets and observed values match across methods. Interpolation tunes parameters within training sets. Its inner partition differs from the ensemble for the first four knndm5 folds.
+The ensemble combines geographically weighted random forest (GRF), TabPFN and the revised spatial GAM with 18 predictor groups, excluding precipitation divided by potential evapotranspiration. Each outer split estimates mixture weights on its training rows using inner spatial and distance-matched folds. Row 1 under fit gives the deployment weights. The outer five-fold test sets and observed values match across methods. Interpolation tunes parameters within training sets. Its inner partition differs from the ensemble for the first four knndm5 folds.
 
 RF17 uses 17 predictor groups (66 columns). IDW uses inverse distance weighting. LocalOK uses local ordinary kriging. Both interpolate training means at unique locations. The full-data map settings selected by spatial five-fold errors are 64 neighbours and power 2 for IDW and 64 neighbours for LocalOK. Both choices reach the largest neighbourhood tested. Other variogram families and RF hyperparameter or seed sensitivity were not evaluated in this comparison.
 
