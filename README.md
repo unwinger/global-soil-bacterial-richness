@@ -1,6 +1,6 @@
 # Global topsoil bacterial richness at 10,000 reads
 
-**Bingyue Yu** · [Model](model/) · [Baselines](baselines/) · [Validation](validation/) · [Sample metadata](metadata/) · [Source credits](metadata/SOURCES.md)
+**Bingyue Yu** · [DOI 10.5281/zenodo.25602438](https://doi.org/10.5281/zenodo.25602438) · [Model](model/) · [Baselines](baselines/) · [Validation](validation/) · [Sample metadata](metadata/) · [Source credits](metadata/SOURCES.md)
 
 The maps estimate how many distinct bacterial 16S V4 amplicon sequence variants (ASVs) would be detected in 10,000 bacterial reads from a local topsoil sample. The study covers 12,499 samples from 160 projects. Averaging within project and 0.1° cell gives 3,634 equally weighted observations in 3,562 geographic cells.
 
@@ -52,6 +52,6 @@ The [model code](model/) and [baseline code](baselines/) take prepared training 
 
 ## Cite this release
 
-Yu, Bingyue. *Global topsoil bacterial richness at 10,000 reads*, version 1.0.0. [Citation metadata](CITATION.cff). Please also credit the [source studies](metadata/project_citations.csv).
+Yu, Bingyue. *Global topsoil bacterial richness at 10,000 reads*, version 1.0.0. Zenodo. [https://doi.org/10.5281/zenodo.25602438](https://doi.org/10.5281/zenodo.25602438). [All versions](https://doi.org/10.5281/zenodo.25602437) · [Citation metadata](CITATION.cff). Please also credit the [source studies](metadata/project_citations.csv).
 
 See [rights and attribution](NOTICE.md) before reuse. This repository does not grant a general open licence.
