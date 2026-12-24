@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Ensemble_richness_0p5.tif",
+    "bytes": 1424004,
+    "sha256": "565b8ed7e31ce493a5891a3a71116f86b1efd8cba3a90e8e23354cb81dec96b3",
+    "valid": 63092,
+    "bands": 3,
+    "parts": [
+      "maps/Ensemble_richness_0p5.tif"
+    ]
+  },
+  {
+    "name": "RF17_richness_0p5.tif",
+    "bytes": 1421116,
+    "sha256": "a326a2c90783988e3e7aa1e3e123b7cb479e387187478c43e18547405c2d4356",
+    "valid": 63092,
+    "bands": 3,
+    "parts": [
+      "maps/RF17_richness_0p5.tif"
+    ]
+  },
+  {
+    "name": "IDW_richness_0p5.tif",
+    "bytes": 1417434,
+    "sha256": "505c61e13bad7630125627020164038948d78b6a20f7dba2e26f15a129e6bc00",
+    "valid": 63092,
+    "bands": 3,
+    "parts": [
+      "maps/IDW_richness_0p5.tif"
+    ]
+  },
+  {
+    "name": "LocalOK_richness_0p5.tif",
+    "bytes": 1414999,
+    "sha256": "d5eea79e600ed099e2127e565995fae2f9ef300f7eadea3218ac32031ebaef81",
+    "valid": 63092,
+    "bands": 3,
+    "parts": [
+      "maps/LocalOK_richness_0p5.tif"
+    ]
+  },
+  {
+    "name": "Ensemble_richness_0p1.tif",
+    "bytes": 22208976,
+    "sha256": "c4ed15a90c5c40e20ac3969301520db2c404b12ef697824852f18b43ea9f12b8",
+    "valid": 1431457,
+    "bands": 3,
+    "parts": [
+      "maps/Ensemble_richness_0p1.tif"
+    ]
+  },
+  {
+    "name": "RF17_richness_0p1.tif",
+    "bytes": 22165747,
+    "sha256": "93cd84f0d8b084fc92d360affa9903d194e8eaf1b49af07947dff0a8d6e67fd9",
+    "valid": 1431457,
+    "bands": 3,
+    "parts": [
+      "maps/RF17_richness_0p1.tif"
+    ]
+  },
+  {
+    "name": "IDW_richness_0p1.tif",
+    "bytes": 21709927,
+    "sha256": "c0947b5134bcbda072d2163174b683cc2d38c8164d180f83fd5d7cce52bc2665",
+    "valid": 1431457,
+    "bands": 3,
+    "parts": [
+      "maps/IDW_richness_0p1.tif"
+    ]
+  },
+  {
+    "name": "LocalOK_richness_0p1.tif",
+    "bytes": 21662022,
+    "sha256": "daf523fc005875c8e13b8d525cf90dc38b9c16c22997f600018b58d708fc4bdb",
+    "valid": 1431457,
+    "bands": 3,
+    "parts": [
+      "maps/LocalOK_richness_0p1.tif"
+    ]
+  },
+  {
+    "name": "Ensemble_richness_0p01.tif",
+    "bytes": 409330258,
+    "sha256": "77b339e0cb30ff64983409d505b22d6451df5bd693f854626c45f51ee1f70c06",
+    "valid": 133050234,
+    "bands": 1,
+    "parts": [
+      "maps/Ensemble/Ensemble_richness_0p01.tif.part00",
+      "maps/Ensemble/Ensemble_richness_0p01.tif.part01",
+      "maps/Ensemble/Ensemble_richness_0p01.tif.part02",
+      "maps/Ensemble/Ensemble_richness_0p01.tif.part03",
+      "maps/Ensemble/Ensemble_richness_0p01.tif.part04",
+      "maps/Ensemble/Ensemble_richness_0p01.tif.part05",
+      "maps/Ensemble/Ensemble_richness_0p01.tif.part06",
+      "maps/Ensemble/Ensemble_richness_0p01.tif.part07",
+      "maps/Ensemble/Ensemble_richness_0p01.tif.part08",
+      "maps/Ensemble/Ensemble_richness_0p01.tif.part09",
+      "maps/Ensemble/Ensemble_richness_0p01.tif.part10"
+    ]
+  },
+  {
+    "name": "RF17_richness_0p01.tif",
+    "bytes": 404389647,
+    "sha256": "ca3600187b6df3083ba32e29f8f04d42105519802dcdd99c76316b3ecbedbc18",
+    "valid": 133050234,
+    "bands": 1,
+    "parts": [
+      "maps/RF17/RF17_richness_0p01.tif.part00",
+      "maps/RF17/RF17_richness_0p01.tif.part01",
+      "maps/RF17/RF17_richness_0p01.tif.part02",
+      "maps/RF17/RF17_richness_0p01.tif.part03",
+      "maps/RF17/RF17_richness_0p01.tif.part04",
+      "maps/RF17/RF17_richness_0p01.tif.part05",
+      "maps/RF17/RF17_richness_0p01.tif.part06",
+      "maps/RF17/RF17_richness_0p01.tif.part07",
+      "maps/RF17/RF17_richness_0p01.tif.part08",
+      "maps/RF17/RF17_richness_0p01.tif.part09",
+      "maps/RF17/RF17_richness_0p01.tif.part10"
+    ]
+  },
+  {
+    "name": "IDW_richness_0p01.tif",
+    "bytes": 217452774,
+    "sha256": "c41b63e6ed7dc47b476e1c72161a7596e6098a75dbf4ad8a91d337e25b848dcb",
+    "valid": 133050234,
+    "bands": 1,
+    "parts": [
+      "maps/IDW/IDW_richness_0p01.tif.part00",
+      "maps/IDW/IDW_richness_0p01.tif.part01",
+      "maps/IDW/IDW_richness_0p01.tif.part02",
+      "maps/IDW/IDW_richness_0p01.tif.part03",
+      "maps/IDW/IDW_richness_0p01.tif.part04",
+      "maps/IDW/IDW_richness_0p01.tif.part05"
+    ]
+  },
+  {
+    "name": "LocalOK_richness_0p01.tif",
+    "bytes": 201966361,
+    "sha256": "4a53f7af50d4908468ad1ffa77cf6470c564f1ecf9a83200ae298b03a98995b3",
+    "valid": 133050234,
+    "bands": 1,
+    "parts": [
+      "maps/LocalOK/LocalOK_richness_0p01.tif.part00",
+      "maps/LocalOK/LocalOK_richness_0p01.tif.part01",
+      "maps/LocalOK/LocalOK_richness_0p01.tif.part02",
+      "maps/LocalOK/LocalOK_richness_0p01.tif.part03",
+      "maps/LocalOK/LocalOK_richness_0p01.tif.part04",
+      "maps/LocalOK/LocalOK_richness_0p01.tif.part05"
+    ]
+  }
+]
