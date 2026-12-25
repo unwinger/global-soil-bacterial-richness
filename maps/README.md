@@ -1,6 +1,8 @@
-# Numerical maps
+# Numerical maps in v1.0.0
 
-The [v1.0.0 release](https://github.com/unwinger/global-soil-bacterial-richness/releases/tag/v1.0.0) provides complete GeoTIFFs. This directory also contains all numerical richness data for offline use. The two coarser scales are ordinary TIFFs. The four fine grids are split into ordered binary parts to fit GitHub's file size limit. All parts of one file must be present. The [manifest](manifest.json) gives the order, byte counts and SHA-256 digests.
+For direct 0.1° predictions, their 0.5° aggregates and ten-fold stability, see the [additional product directory](tenfold/). It has a separate grid support and [checksum list](tenfold/SHA256SUMS.txt). The instructions below cover the v1.0.0 maps.
+
+The [v1.0.0 release](https://github.com/unwinger/global-soil-bacterial-richness/releases/tag/v1.0.0) provides complete GeoTIFFs. This directory also contains all v1.0.0 numerical richness data for offline use. The two coarser scales are ordinary TIFFs. The four fine grids are split into ordered binary parts to fit GitHub's file size limit. All parts of one file must be present. The [manifest](manifest.json) gives the order, byte counts and SHA-256 digests.
 
 ## Restore from an archive
 

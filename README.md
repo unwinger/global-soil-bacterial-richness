@@ -1,12 +1,26 @@
 # Global topsoil bacterial richness at 10,000 reads
 
-**Bingyue Yu** · [DOI 10.5281/zenodo.25602438](https://doi.org/10.5281/zenodo.25602438) · [Model](model/) · [Baselines](baselines/) · [Validation](validation/) · [Sample metadata](metadata/) · [Source credits](metadata/SOURCES.md)
+**Bingyue Yu** · [v1.0.0 DOI 10.5281/zenodo.25602438](https://doi.org/10.5281/zenodo.25602438) · [Model](model/) · [Baselines](baselines/) · [Validation](validation/) · [Sample metadata](metadata/) · [Source credits](metadata/SOURCES.md)
 
 The maps estimate how many distinct bacterial 16S V4 amplicon sequence variants (ASVs) would be detected in 10,000 bacterial reads from a local topsoil sample. The study covers 12,499 samples from 160 projects. Averaging within project and 0.1° cell gives 3,634 equally weighted observations in 3,562 geographic cells.
 
 ![Global predictions of expected bacterial ASV richness at 0.01 degrees](docs/richness.png)
 
-## Download numerical maps
+## Direct 0.1° predictions and ten-fold stability
+
+[Band guide and reproducible 0.5° aggregation](maps/tenfold/) · [Summary statistics](maps/tenfold/summary.csv) · [SHA-256 checksums](maps/tenfold/SHA256SUMS.txt)
+
+| Product | Direct 0.1° | Aggregated 0.5° |
+|:---|---:|---:|
+| Full-data ensemble | [TIFF](maps/tenfold/0p1/Ensemble_direct_0p1.tif?raw=true) | [TIFF](maps/tenfold/0p5/Ensemble_from_0p1_0p5.tif?raw=true) |
+| Ten refits, bands 1–10 | [TIFF](maps/tenfold/0p1/Random10_predictions_0p1.tif?raw=true) | [TIFF](maps/tenfold/0p5/Random10_predictions_0p5.tif?raw=true) |
+| Mean of ten predictions | [TIFF](maps/tenfold/0p1/Random10_mean_0p1.tif?raw=true) | [TIFF](maps/tenfold/0p5/Random10_mean_0p5.tif?raw=true) |
+| Sample SD (ASVs) | [TIFF](maps/tenfold/0p1/Random10_SD_0p1.tif?raw=true) | [TIFF](maps/tenfold/0p5/Random10_SD_0p5.tif?raw=true) |
+| Coefficient of variation (%) | [TIFF](maps/tenfold/0p1/Random10_CV_percent_0p1.tif?raw=true) | [TIFF](maps/tenfold/0p5/Random10_CV_percent_0p5.tif?raw=true) |
+
+These additional maps use direct predictions at 0.1° cell centres. The 0.5° maps average each fit separately over supported area before computing the ten-fold statistics. Use band 1 of the full-data ensemble for richness. SD and CV describe sensitivity to overlapping training subsets. These files are available in the repository after v1.0.0. Cite the Git commit used for this collection.
+
+## Download the v1.0.0 maps
 
 | Product | 0.01° | 0.1° | 0.5° |
 |:---|---:|---:|---:|
@@ -36,7 +50,7 @@ The ensemble had the highest pooled R² of these seven models under both geograp
 
 See [all R² values](validation/R2.csv) for the components, kNNDM ten-fold baselines, training fits and out-of-bag diagnostics. [Full metrics](validation/scores.csv) include RMSE, MAE, bias and variability across splits. Recompute the table from the published fold statistics with `python validation/recompute.py`.
 
-## Environmental applicability
+## Environmental applicability of the v1.0.0 maps
 
 The [ensemble input domain](applicability/) covers 93.01% of supported area under spatial five-fold calibration and 91.90% under kNNDM. The map uses the 75 nonconstant columns among the 83 distinct environmental inputs. Both layers share the prediction mask.
 
@@ -50,7 +64,7 @@ We combined geographically weighted random forest (33.97%), TabPFN (46.15%) and 
 
 The [model code](model/) and [baseline code](baselines/) take prepared training and query tables. Run `python scripts/check_samples.py`, `python model/test_ensemble.py` and `python validation/recompute.py` to check response aggregation, model weights and scores. Refitting also requires separately sourced covariates, locations and the TabPFN checkpoint.
 
-## Cite this release
+## Cite the v1.0.0 release
 
 Yu, Bingyue. *Global topsoil bacterial richness at 10,000 reads*, version 1.0.0. Zenodo. [https://doi.org/10.5281/zenodo.25602438](https://doi.org/10.5281/zenodo.25602438). [All versions](https://doi.org/10.5281/zenodo.25602437) · [Citation metadata](CITATION.cff). Please also credit the [source studies](metadata/project_citations.csv).
 
