@@ -15,7 +15,7 @@ The study used a 150 bp V4 segment, DADA2 and [SILVA release 144](https://www.ar
 
 ## Mapping inputs and models
 
-The following links document the source audit for the mapping workflow. Consult each version's original terms before reuse.
+The [methods](../model/#mapping-covariates) list all 34 environmental covariates used across richness and Shannon mapping, with source periods, units and references. Consult each version's original terms before reuse.
 
 - Terrain derivatives use elevation from [WorldClim](https://www.worldclim.org/about.html). The source DEM and covariate stacks are excluded.
 - See [SoilGrids](https://isric.org/explore/soilgrids), [Bickel CWC](https://doi.org/10.5281/zenodo.5078258), [HLUH](https://doi.org/10.5281/zenodo.18812020), [SBIO](https://doi.org/10.5281/zenodo.7134169) and [ECe](https://doi.org/10.5281/zenodo.16430116) for authors, versions and CC BY 4.0 credits. The [land-cover mirror](https://doi.org/10.5281/zenodo.21085632) derives from [C3S land cover](https://cds.climate.copernicus.eu/datasets/satellite-land-cover?tab=overview).

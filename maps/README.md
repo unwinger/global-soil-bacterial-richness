@@ -1,4 +1,8 @@
-# Numerical maps in v1.0.0
+# Numerical maps
+
+[Shannon diversity maps and validation](shannon/) · [Shared mapping covariates and references](../model/#mapping-covariates)
+
+## Richness in v1.0.0
 
 For direct 0.1° predictions, their 0.5° aggregates and ten-fold stability, see the [additional product directory](tenfold/). It has a separate grid support and [checksum list](tenfold/SHA256SUMS.txt). The instructions below cover the v1.0.0 maps.
 

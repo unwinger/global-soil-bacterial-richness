@@ -1,12 +1,20 @@
-# Global topsoil bacterial richness at 10,000 reads
+# Global topsoil bacterial richness and Shannon diversity at 10,000 reads
 
-**Bingyue Yu** · [v1.0.0 DOI 10.5281/zenodo.25602438](https://doi.org/10.5281/zenodo.25602438) · [Model](model/) · [Baselines](baselines/) · [Validation](validation/) · [Sample metadata](metadata/) · [Source credits](metadata/SOURCES.md)
+**Bingyue Yu** · [v1.0.0 DOI 10.5281/zenodo.25602438](https://doi.org/10.5281/zenodo.25602438) · [Methods](model/) · [Covariates and references](model/#mapping-covariates) · [Baselines](baselines/) · [Validation](validation/) · [Sample metadata](metadata/) · [Source credits](metadata/SOURCES.md)
 
-The maps estimate how many distinct bacterial 16S V4 amplicon sequence variants (ASVs) would be detected in 10,000 bacterial reads from a local topsoil sample. The study covers 12,499 samples from 160 projects. Averaging within project and 0.1° cell gives 3,634 equally weighted observations in 3,562 geographic cells.
+The richness maps estimate how many distinct bacterial 16S V4 amplicon sequence variants (ASVs) would be detected in 10,000 bacterial reads from a local topsoil sample. The study covers 12,499 samples from 160 projects. Averaging within project and 0.1° cell gives 3,634 equally weighted observations in 3,562 geographic cells.
 
 ![Global predictions of expected bacterial ASV richness at 0.01 degrees](docs/richness.png)
 
-## Direct 0.1° predictions and ten-fold stability
+## Shannon diversity
+
+The primary map predicts Shannon diversity at 0.1° cell centres in natural-log units (nats). The ensemble achieved a spatial five-fold R² of **0.1961**, RMSE of **0.5726** and MAE of **0.4036**. The fine grid and the area mean provide two additional ways to use these predictions.
+
+[0.1° direct TIFF](maps/shannon/Shannon_direct_0p1.tif?raw=true) · [0.01° fine grid and restoration](maps/shannon/#restore-the-fine-grid) · [0.1° area mean TIFF](maps/shannon/Shannon_area_mean_0p1.tif?raw=true) · [Area coverage TIFF](maps/shannon/Shannon_area_support_0p1.tif?raw=true) · [Maps and validation](maps/shannon/) · [Shannon methods](model/#shannon-diversity)
+
+The Shannon and ten-fold products were added after the v1.0.0 richness archive. Cite the Git commit used for these additions.
+
+## Direct 0.1° richness predictions and ten-fold stability
 
 [Band guide and reproducible 0.5° aggregation](maps/tenfold/) · [Summary statistics](maps/tenfold/summary.csv) · [SHA-256 checksums](maps/tenfold/SHA256SUMS.txt)
 
@@ -18,7 +26,7 @@ The maps estimate how many distinct bacterial 16S V4 amplicon sequence variants 
 | Sample SD (ASVs) | [TIFF](maps/tenfold/0p1/Random10_SD_0p1.tif?raw=true) | [TIFF](maps/tenfold/0p5/Random10_SD_0p5.tif?raw=true) |
 | Coefficient of variation (%) | [TIFF](maps/tenfold/0p1/Random10_CV_percent_0p1.tif?raw=true) | [TIFF](maps/tenfold/0p5/Random10_CV_percent_0p5.tif?raw=true) |
 
-These additional maps use direct predictions at 0.1° cell centres. The 0.5° maps average each fit separately over supported area before computing the ten-fold statistics. Use band 1 of the full-data ensemble for richness. SD and CV describe sensitivity to overlapping training subsets. These files are available in the repository after v1.0.0. Cite the Git commit used for this collection.
+These additional maps use direct predictions at 0.1° cell centres. The 0.5° maps average each fit separately over supported area before computing the ten-fold statistics. Use band 1 of the full-data ensemble for richness. SD and CV describe sensitivity to overlapping training subsets.
 
 ## Download the v1.0.0 maps
 
@@ -34,7 +42,7 @@ These additional maps use direct predictions at 0.1° cell centres. The 0.5° ma
 
 All maps use WGS 84 (EPSG:4326). Read richness from band 1 and mask −9999. The two coarser grids are valid-area-weighted means derived directly from the 0.01° predictions. Use the numerical TIFFs for analysis. The previews use the Equal Earth projection and Natural Earth coastlines.
 
-## How well do the maps predict held-out observations?
+## How well do the richness maps predict held-out observations?
 
 | Model | Spatial 5-fold R² | kNNDM 5-fold R² | Random 10-fold R² | Mean R² across 100 random holdouts |
 |:---|---:|---:|---:|---:|
@@ -46,7 +54,7 @@ All maps use WGS 84 (EPSG:4326). Read richness from band 1 and mask −9999. The
 | Inverse distance weighting | 0.0733 | 0.1585 | 0.3935 | 0.4023 |
 | Local ordinary kriging | 0.0804 | 0.1520 | 0.4085 | 0.4141 |
 
-The ensemble had the highest pooled R² of these seven models under both geographic designs. Under 20° spatial blocking, the root mean squared error was 495.57 ASVs. The scores apply to study-cell means. Historical model comparisons used these folds, and some projects span folds. Random splits allow neighbouring sites on opposite sides of a split.
+The ensemble had the highest pooled R² of these seven models under both geographic designs. Under 20° spatial blocking, the root mean squared error was 495.57 ASVs. Historical model comparisons used these folds, and some projects span folds. Random splits allow neighbouring sites on opposite sides of a split.
 
 See [all R² values](validation/R2.csv) for the components, kNNDM ten-fold baselines, training fits and out-of-bag diagnostics. [Full metrics](validation/scores.csv) include RMSE, MAE, bias and variability across splits. Recompute the table from the published fold statistics with `python validation/recompute.py`.
 
@@ -58,11 +66,11 @@ The [ensemble input domain](applicability/) covers 93.01% of supported area unde
 
 Both calibrations cover 91.90% of mapped area. Spatial calibration alone adds 1.12 percentage points. Neither covers 6.99%. Grey land lacks predictions. The percentages use unrounded ellipsoidal areas and may differ from 100% in total after rounding.
 
-## How the maps were built
+## How the richness maps were built
 
 We combined geographically weighted random forest (33.97%), TabPFN (46.15%) and a spatial generalized additive model (19.88%). We estimated the weights from out-of-fold predictions. The deployed GAM retains precipitation and omits the precipitation-to-potential-evapotranspiration ratio. Training pooled sequencing protocols. The 0.01° spacing describes the prediction grid. Environmental measurements and site observations have different spatial supports.
 
-The [model code](model/) and [baseline code](baselines/) take prepared training and query tables. Run `python scripts/check_samples.py`, `python model/test_ensemble.py` and `python validation/recompute.py` to check response aggregation, model weights and scores. Refitting also requires separately sourced covariates, locations and the TabPFN checkpoint.
+The [richness model code](model/) and [baseline code](baselines/) take prepared training and query tables. Run `python scripts/check_samples.py`, `python model/test_ensemble.py` and `python validation/recompute.py` to check response aggregation, model weights and scores. Refitting also requires separately sourced covariates, locations and the TabPFN checkpoint.
 
 ## Cite the v1.0.0 release
 

@@ -25,10 +25,23 @@ python maps/shannon/restore.py --verify-only
 
 The first command reconstructs and checks `rasters/Shannon_0p01.tif` (389,913,674 bytes). The second verifies all four rasters from the repository files without writing a copy.
 
+## Spatial validation
+
+We used nested spatial cross-validation with five outer folds of 20° blocks and four inner folds. The following statistics pool all 3,634 held-out predictions. RMSE and MAE are in nats.
+
+| Model | R² | RMSE | MAE |
+|---|---:|---:|---:|
+| **Mapped ensemble** | **0.1961** | **0.5726** | **0.4036** |
+| Geographically weighted random forest | 0.1510 | 0.5884 | 0.4184 |
+| TabPFN | 0.1736 | 0.5805 | 0.4213 |
+| Spatial GAM | 0.1681 | 0.5825 | 0.4079 |
+
+[Response and model](../../model/#shannon-diversity) · [Mapping covariates and sources](../../model/#mapping-covariates) · [Full and fold-specific parameters](parameters.csv) · [Pooled and individual fold scores](spatial_scores.csv)
+
 ## Interpretation and reuse
 
 The ensemble combines geographically weighted random forest, TabPFN and a spatial generalized additive model fitted to Shannon diversity. The masks coincide with their corresponding richness grids. The richness applicability and refit variability layers have no Shannon calibration.
 
-The source cropland fraction exceeds one in 395 valid fine cells and three direct 0.1° cells. An unusual precipitation pattern of 0.1 mm in each calendar month occurs in 5,782 valid fine cells and 54 direct 0.1° cells. We retained the original predictions because the sources assign valid numerical codes. Treat these locations as extrapolations.
+The source cropland fraction exceeds one in 395 valid fine cells and three direct 0.1° cells. An unusual precipitation pattern of 0.1 mm in each calendar month occurs in 5,782 valid fine cells and 54 direct 0.1° cells. We retained the original predictions because the sources assign valid numerical codes. Both values lie outside the corresponding training ranges. Interpret predictions at these sites with care.
 
 These files postdate the v1.0.0 richness archive. Cite the Git commit used and the [source studies](../../metadata/project_citations.csv). See the [usage notice](../../NOTICE.md) and [source credits](../../metadata/SOURCES.md).
