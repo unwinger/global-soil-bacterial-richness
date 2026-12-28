@@ -1,0 +1,62 @@
+{
+  "name": "Shannon_0p01.tif",
+  "bytes": 389913674,
+  "sha256": "7c553bf6f28043f15891736f0158ccf9e798af311cde5c223e95438db15bea54",
+  "parts": [
+    {
+      "path": "fine/Shannon_0p01.tif.part00",
+      "bytes": 37748736,
+      "sha256": "dd0a403d9d8f76a14bbe4cac15b6c4065f7068f9aae45b114b2d75026d4dbee4"
+    },
+    {
+      "path": "fine/Shannon_0p01.tif.part01",
+      "bytes": 37748736,
+      "sha256": "7b1178a02f875ee3d7c66c29e53774520db014a72b0d19bf664ae140e017011b"
+    },
+    {
+      "path": "fine/Shannon_0p01.tif.part02",
+      "bytes": 37748736,
+      "sha256": "2a183a81c2c2e78de3d4f18a7717d29dca0e4c08bf2f928f18f3e810feec60df"
+    },
+    {
+      "path": "fine/Shannon_0p01.tif.part03",
+      "bytes": 37748736,
+      "sha256": "73252ed6911cfa775ef4428b071c1b7e06e2f6c1c03ec6505375df012f5f2bd3"
+    },
+    {
+      "path": "fine/Shannon_0p01.tif.part04",
+      "bytes": 37748736,
+      "sha256": "7746c69a652c9a799c86dd7c7b0570ec795b9c1fe6cedf0a5a414022de1b7539"
+    },
+    {
+      "path": "fine/Shannon_0p01.tif.part05",
+      "bytes": 37748736,
+      "sha256": "d723dcf03fd7a14544e8bc3a7a2c2bfef9b9c33a74e278856df7afade7f516bc"
+    },
+    {
+      "path": "fine/Shannon_0p01.tif.part06",
+      "bytes": 37748736,
+      "sha256": "cb734b68fc34ae6940ddcf220589334095c34b857314531179bfc1877e60cf61"
+    },
+    {
+      "path": "fine/Shannon_0p01.tif.part07",
+      "bytes": 37748736,
+      "sha256": "aab96c90ffbb5a8b7d6034de5a2733c6b1049973ffcda588af46344cf4fd572f"
+    },
+    {
+      "path": "fine/Shannon_0p01.tif.part08",
+      "bytes": 37748736,
+      "sha256": "d9afa71bef5295eedb44e89512fedd428c04dd75546958f4cc7ed2fad3401411"
+    },
+    {
+      "path": "fine/Shannon_0p01.tif.part09",
+      "bytes": 37748736,
+      "sha256": "35b0ffcef717afd4ddf17964ff56fab9aa3e4b373b2cf5a11bae863a50fb63b7"
+    },
+    {
+      "path": "fine/Shannon_0p01.tif.part10",
+      "bytes": 12426314,
+      "sha256": "eb2c726fbcadb61383d07dd158a0ab64dfdec208f12912ac458cb5989434a5f9"
+    }
+  ]
+}
