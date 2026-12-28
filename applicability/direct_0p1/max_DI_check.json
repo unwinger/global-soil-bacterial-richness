@@ -1,0 +1,62 @@
+{
+  "status": "verified",
+  "flat_zero_based": 487546,
+  "longitude": -25.35,
+  "latitude": 76.45,
+  "source_row": 325,
+  "source_column": 3711,
+  "climate": {
+    "ppt": {
+      "source": "TerraClimate_19912020_ppt.nc",
+      "sha256": "eae7eaa3f27c17376178af7a51e6cc5918287d99df35dc00e93ef274b174f211",
+      "raw": [
+        1228,
+        817,
+        369,
+        453,
+        451,
+        382,
+        427,
+        713,
+        736,
+        948,
+        723,
+        608
+      ],
+      "nodata": -2147483648,
+      "valid_months": 12,
+      "annual_mm": 785.5
+    },
+    "pet": {
+      "source": "TerraClimate_19912020_pet.nc",
+      "sha256": "9db4b1dde786731be0f40f359115518099d5f0dcb464a205132a51ca290b694a",
+      "raw": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nodata": -2147483648,
+      "valid_months": 12,
+      "annual_mm": 0.1
+    }
+  },
+  "ratio": 7855.0,
+  "training_range": [
+    0.0008861320336730175,
+    10.04695797
+  ],
+  "share_of_squared_distance": 0.9999985078131126,
+  "DI": 1050.6368360743595,
+  "DI_median": 0.2606043292464024,
+  "both_outside": true,
+  "source_value_retained": true
+}

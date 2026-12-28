@@ -40,7 +40,7 @@ We used nested spatial cross-validation with five outer folds of 20° blocks and
 
 ## Interpretation and reuse
 
-The ensemble combines geographically weighted random forest, TabPFN and a spatial generalized additive model fitted to Shannon diversity. The masks coincide with their corresponding richness grids. The richness applicability and refit variability layers have no Shannon calibration.
+The ensemble combines geographically weighted random forest, TabPFN and a spatial generalized additive model fitted to Shannon diversity. The masks coincide with their corresponding richness grids. The [0.1° centre applicability and DI layers](../../applicability/direct_0p1/) are shared by both full-data centre predictions. The ten-fold refit variability layers describe richness only.
 
 The source cropland fraction exceeds one in 395 valid fine cells and three direct 0.1° cells. An unusual precipitation pattern of 0.1 mm in each calendar month occurs in 5,782 valid fine cells and 54 direct 0.1° cells. We retained the original predictions because the sources assign valid numerical codes. Both values lie outside the corresponding training ranges. Interpret predictions at these sites with care.
 

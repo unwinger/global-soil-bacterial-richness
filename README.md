@@ -12,7 +12,13 @@ The primary map predicts Shannon diversity at 0.1° cell centres in natural-log 
 
 [0.1° direct TIFF](maps/shannon/Shannon_direct_0p1.tif?raw=true) · [0.01° fine grid and restoration](maps/shannon/#restore-the-fine-grid) · [0.1° area mean TIFF](maps/shannon/Shannon_area_mean_0p1.tif?raw=true) · [Area coverage TIFF](maps/shannon/Shannon_area_support_0p1.tif?raw=true) · [Maps and validation](maps/shannon/) · [Shannon methods](model/#shannon-diversity)
 
-The Shannon and ten-fold products were added after the v1.0.0 richness archive. Cite the Git commit used for these additions.
+The Shannon, ten-fold and direct applicability products postdate the v1.0.0 richness archive. Cite the Git commit used for these additions.
+
+## Environmental applicability at 0.1° cell centres
+
+[Download AOA](applicability/direct_0p1/AOA_direct_0p1.tif?raw=true) · [Download DI](applicability/direct_0p1/DI_direct_0p1.tif?raw=true) · [Map, thresholds and counts](applicability/direct_0p1/)
+
+The full-data richness and Shannon maps share this environmental diagnostic. Under the primary spatial calibration, **1,214,465 of 1,329,357** supported centres lie inside the domain (91.357% of centres and 93.024% of their total area). In the AOA raster, select band 1 equal to 1 for the primary domain. Band 2 gives the kNNDM sensitivity result. Use the separate v1.0.0 coverage layers for area averages derived from the fine grid.
 
 ## Direct 0.1° richness predictions and ten-fold stability
 

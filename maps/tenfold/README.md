@@ -14,6 +14,8 @@ Use the **full-data ensemble** for expected local bacterial ASV richness at 10,0
 
 ## Choose the grid
 
+Pair the full-data 0.1° map with the [cell-centre applicability and DI layers](../../applicability/direct_0p1/), shared with Shannon diversity. Each flag describes the centre of one 0.1° cell.
+
 Both grids use WGS 84 (EPSG:4326), with the upper left corner at (−180°, 90°). Mask −9999 in prediction and stability bands. Zero is valid. All predictions, means, SDs and CVs share one mask at each resolution.
 
 | Grid | Dimensions | Valid cells | NoData cells | Storage |

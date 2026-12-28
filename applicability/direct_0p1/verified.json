@@ -1,0 +1,129 @@
+{
+  "status": "verified",
+  "grid": "EPSG:4326, 3600 x 1800, 0.1 degree centres, origin (-180, 90)",
+  "method": "v1.0.0 ensemble, response independent",
+  "query_sha256": "229271d6f1d72b15e234a5986fb2401fba23e2498b63eb244112a1d979a7b278",
+  "masks_sha256": {
+    "Ensemble_direct_0p1.tif": "722f7320348906334368a71887d801760cae946efab1546f00c2fa14ff27a772",
+    "Shannon_direct_0p1.tif": "4a5549e71a427e42e07aa6829485b2167943b20c9b5abe5ee6158d04114e5ee7"
+  },
+  "base_valid": 1386110,
+  "extra_unavailable": 56753,
+  "valid": 1329357,
+  "nodata": 5150643,
+  "distinct_cells": 3562,
+  "study_cells": 3634,
+  "study_DI_max_absolute_difference": 0.0,
+  "calibration": {
+    "rows": 3634,
+    "predictors": 83,
+    "active": 75,
+    "mean_pair_distance": 11.148074932024825,
+    "spatial5": {
+      "q1": 0.19421021319838694,
+      "q3": 0.3280792584395805,
+      "maximum": 5.421880531005831,
+      "threshold": 0.528882826301371,
+      "outside": 189
+    },
+    "knndm5": {
+      "q1": 0.16596050053229933,
+      "q3": 0.3006382467263313,
+      "maximum": 5.422181032915126,
+      "threshold": 0.5026548660173793,
+      "outside": 179
+    }
+  },
+  "support_and_coordinates_equal": true,
+  "version": {
+    "python": "3.12.4",
+    "scipy": "1.15.2",
+    "numpy": "2.2.4",
+    "rasterio": "1.5.0",
+    "GDAL": "3.12.1"
+  },
+  "checked_centres": 1329357,
+  "independent_classifier_mismatches": 0,
+  "internal_brute_force_rechecks": 803,
+  "min_DI": 0.005138479540243867,
+  "max_DI": 1050.6368360743595,
+  "closest_to_cutoffs": [
+    3.621166105860496e-07,
+    4.421609591798159e-07
+  ],
+  "count_tied_to_cutoffs": [
+    0,
+    0
+  ],
+  "summary": [
+    {
+      "category": "supported",
+      "cells": 1329357,
+      "cell_percent": 100.0,
+      "footprint_km2": 122584054.16569012,
+      "footprint_percent": 100.0
+    },
+    {
+      "category": "spatial5_inside",
+      "cells": 1214465,
+      "cell_percent": 91.35732538362532,
+      "footprint_km2": 114032454.21685594,
+      "footprint_percent": 93.0238887863217
+    },
+    {
+      "category": "spatial5_outside",
+      "cells": 114892,
+      "cell_percent": 8.642674616374684,
+      "footprint_km2": 8551599.948834155,
+      "footprint_percent": 6.976111213678271
+    },
+    {
+      "category": "knndm5_inside",
+      "cells": 1198743,
+      "cell_percent": 90.17464834502695,
+      "footprint_km2": 112655487.50579888,
+      "footprint_percent": 91.90060507668366
+    },
+    {
+      "category": "knndm5_outside",
+      "cells": 130614,
+      "cell_percent": 9.825351654973044,
+      "footprint_km2": 9928566.659891179,
+      "footprint_percent": 8.099394923316275
+    },
+    {
+      "category": "inside_both",
+      "cells": 1198743,
+      "cell_percent": 90.17464834502695,
+      "footprint_km2": 112655487.50579888,
+      "footprint_percent": 91.90060507668366
+    },
+    {
+      "category": "spatial5_only",
+      "cells": 15722,
+      "cell_percent": 1.18267703859836,
+      "footprint_km2": 1376966.711057024,
+      "footprint_percent": 1.123283709638004
+    },
+    {
+      "category": "knndm5_only",
+      "cells": 0,
+      "cell_percent": 0.0,
+      "footprint_km2": 0.0,
+      "footprint_percent": 0.0
+    },
+    {
+      "category": "outside_both",
+      "cells": 114892,
+      "cell_percent": 8.642674616374684,
+      "footprint_km2": 8551599.948834155,
+      "footprint_percent": 6.976111213678271
+    }
+  ],
+  "sha256": {
+    "input_checks.json": "86a477bd52ec7943d82a7b555774e4dd3116ae202ed0adc08682ec688bc4f72e",
+    "AOA_direct_0p1.tif": "09df3cecb0222620bb93bcd7a139fece3d1762240cce7e7aa43333e8c984b19a",
+    "DI_direct_0p1.tif": "2196ec3462733aca1de83b3c3c89f8146080dc0b550436445929a2f0fc930357",
+    "area_and_counts.csv": "ef163e5de09d3103be8827cb6922cc075ca92fde7570be862fbda9e4cb2bc14f"
+  }
+}

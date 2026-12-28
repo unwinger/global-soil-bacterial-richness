@@ -1,0 +1,5 @@
+Environmental applicability of the 0.1° cell-centre predictions of global topsoil bacterial richness and Shannon diversity.
+
+The map compares two five-fold calibrations of environmental dissimilarity for the same 1,329,357 cell centres. Teal marks centres inside both domains. Gold marks centres inside the 20° spatial-block domain only. Purple marks centres outside both domains. Grey land lacks predictions. The kNNDM domain is nested within the spatial-block domain. Percentages use the WGS 84 ellipsoidal areas of whole cells with supported centres. The reference comprises 3,634 study–cell records across 3,562 geographic cells. Environmental similarity does not quantify local prediction error.
+
+The Equal Earth display (EPSG:8857) uses nearest-neighbour sampling of the 0.1° WGS 84 classification. Scale varies with latitude. Coastlines come from Natural Earth (public domain). Numerical source data are in AOA_direct_0p1.tif.

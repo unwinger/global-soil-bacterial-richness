@@ -1,5 +1,11 @@
 # Environmental area of applicability
 
+Use the [0.1° cell-centre classification and dissimilarity index](direct_0p1/) with the direct richness and Shannon maps. Both bands classify individual centres.
+
+## Fine grid and area averages
+
+The table below covers the original v1.0.0 layers. The two coarser grids report the fraction of supported fine-grid area inside the domain.
+
 Use band 1 for the primary 20° spatial five-fold calibration. Band 2 shows the sensitivity to five-fold k-nearest-neighbour distance matching (kNNDM). Each band uses the same environmental distances and a different threshold.
 
 | WGS 84 grid | Valid cells | NoData cells | Values |
